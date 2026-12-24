@@ -1,0 +1,1 @@
+ENGINE=A k=8 Pk=9699690 X=1000000000000000000 smooth_centres=290285 unresolved_p1=83 bad_centres=52 bad_starts=373982280 last_bad_n=846111420 last_bad_c=853572720
